@@ -87,17 +87,17 @@
           "no-server"
         ],
         "sortKeys": {
-          "updated": 1797232856
+          "updated": 1797237179
         }
       },
       "versions": [
         {
-          "version": "1.0.90",
-          "publishTimestamp": 1797232856,
+          "version": "1.0.95",
+          "publishTimestamp": 1797237179,
           "source": {
             "type": "git",
             "url": "https://github.com/luwendi-qq/dsh-eva-skin",
-            "commit": "e5cd8b9907b5674c8ceabeb0e233fc133d58867a"
+            "commit": "1f7e5b957d855bab1244a6f8a8a11f11e66ef714"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
